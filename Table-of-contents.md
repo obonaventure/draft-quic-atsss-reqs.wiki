@@ -5,9 +5,12 @@ Spencer is suggesting
 Anna: added suggestions in Spencers TOC, marking them as such.
 
 Andreas: added suggestions, marking them as such.
+Ditto Stephen
 
 # Abstract
 # Introduction
+(Stephen: I think the intro should include operator motivation and requirements for ATSSS. This probably covers some of the "What ATSSS is intended to do" section. The operator motivation is largely to have the ability to deliver the best possible user experience to the end customer by using both the fixed and mobile access networks. The requirements are driven by the two primary operator use cases: fixed hybrid access for the residential gateway and the nomadic mobile device. The main requirements are: failover, boosted throughput (i.e. topping up the operator's preferred access with capacity from the secondary access to achieve the desired throughput), and fast seamless handover for real time services)
+
 # Concept and terminology (Addition suggested by Andreas)
 (Andreas: start with terminology that defines terms later used, and the main concepts. Then we can go in the details of what Reliable 16 and Reliable 17 puts in following separate sections, which can be parts of what Anna proposed)
 # High level overview of ATSSS (Addition suggested by Anna)
