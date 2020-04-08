@@ -1,6 +1,7 @@
 Please provide a brief description for a proposed table of contents for the draft
 
 Spencer is suggesting 
+
 Anna: added suggestions in Spencers TOC, marking them as such.
 
 # Abstract
@@ -16,5 +17,6 @@ Anna: added suggestions in Spencers TOC, marking them as such.
 # What ATSSS extensions are targeted in Release 17 (Addition suggested by Anna)
 # What problems 3GPP is encountering using MP-TCP
 Are any of these problems unique to 3GPP usage in ATSSS?
+
 (Anna: Perhaps phrase title as limitations rather than problems.)
 (Anna: This should be tied to the target for Release 17 and the requirements that poses.)
