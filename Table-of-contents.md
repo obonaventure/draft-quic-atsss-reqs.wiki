@@ -7,7 +7,7 @@ Anna: added suggestions in Spencers TOC, marking them as such.
 # Abstract
 # Introduction
 # High level overview of ATSSS (Addition suggested by Anna)
-(Anna: I suggest to start with a high level overview of ATSSS and then go into the functionality in Release 16 and the target for Release 17.)
+(Anna: I suggest to start with a high level overview of ATSSS and then go into the functionality in Release 16 and the target for Release 17. This high level overview may also be done as introductory text if we choose to make the Rel16, use of MPTCP and Rel17 parts subsections.)
 # What ATSSS is intended to do (in Release 16?)
 (Spencer believes the scope of ATSSS is a lot more limited than "sharing bandwidth appropriately across multiple arbitrary paths", which is probably what's driving the people in QUIC who are worried about general multipath solutions)
 
