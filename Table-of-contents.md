@@ -10,20 +10,24 @@ Ditto Stephen
 # Abstract
 # Introduction
 (Stephen: I think the intro should include operator motivation and requirements for ATSSS. This probably covers some of the "What ATSSS is intended to do" section. The operator motivation is largely to have the ability to deliver the best possible user experience to the end customer by using both the fixed and mobile access networks. The requirements are driven by the two primary operator use cases: fixed hybrid access for the residential gateway and the nomadic mobile device. The main requirements are: failover, boosted throughput (i.e. topping up the operator's preferred access with capacity from the secondary access to achieve the desired throughput), and fast seamless handover for real time services)
+
 (Spencer: I would agree with that plan. ("Of course, that's what I meant, it's just not what I said". See any of my -00 drafts for samples).
 
 # Concept and terminology (Addition suggested by Andreas)
 (Andreas: start with terminology that defines terms later used, and the main concepts. Then we can go in the details of what Reliable 16 and Reliable 17 puts in following separate sections, which can be parts of what Anna proposed)
+
 (Spencer: Yes, although I hope there aren't a lot of terms. My opinion is, the more this draft maps onto the 5G architecture, the less successful we would be in explaining it to the IETF)
 
 # High level overview of ATSSS (Addition suggested by Anna)
 (Anna: I suggest to start with a high level overview of ATSSS and then go into the functionality in Release 16 and the target for Release 17. This high level overview may also be done as introductory text if we choose to make the Rel16, use of MPTCP and Rel17 parts subsections.)
+
 (Spencer would agree with this, but again, it's going to be really important that we don't explain too much - and explaining differences between Rel16 and Rel17 would likely be "too much" for IETF people who don't follow 3GPP. So I'd explain Rel17 as practiced today, if that's our baseline)
 
 # What ATSSS is intended to do (in Release 16?)
 (Spencer believes the scope of ATSSS is a lot more limited than "sharing bandwidth appropriately across multiple arbitrary paths", which is probably what's driving the people in QUIC who are worried about general multipath solutions)
 
 (Markus: An important fact of ATSSS and Hybrid Access architecture is, that MP protocols are not implemented E2E, rather they are terminated between UE/RG and operator network. MPTCP in this respect is easy to handle, since it can be terminated/converted by a TCP proxy. (MP-)QUIC put the challenge that it is intended to work E2E, without any opportunity to intercept in between.
+
 (Spencer - yes, that will be key. It's worth asking now, if this is the only challenge we see to using (MP-)QUIC. )
 
 # ATSSS Requirements
@@ -47,7 +51,9 @@ Spencer: I think this is also important in the concepts material)
 
 # What problems 3GPP is encountering using MP-TCP
 Are any of these problems unique to 3GPP usage in ATSSS?
+
 (Anna: Perhaps phrase title as limitations rather than problems.)
+
 (Spencer: I agree)
 
 (Anna: This should be tied to the target for Release 17 and the requirements that poses.)
