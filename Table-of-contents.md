@@ -23,6 +23,8 @@ Ditto Stephen
 (Andreas: Here can be the list of requirements that are analysed based on the Concept and ATSSS architecture.)
 # How ATSSS uses MP-TCP
 (Anna: I assume this should still refer to Release 16. I suggest to make this clear in the title or it could be a subsection of the one above.)
+
+(Stephen: Somewhere we need to cover the fact that ATSSS has two multipath delivery frameworks: MPTCP and ATSSS-LL. Rel 17 is trying to identify a solution that covers use cases that cannot be satisfied by either of these frameworks)
 # What ATSSS extensions are targeted in Release 17 (Addition suggested by Anna)
 # What problems 3GPP is encountering using MP-TCP
 Are any of these problems unique to 3GPP usage in ATSSS?
