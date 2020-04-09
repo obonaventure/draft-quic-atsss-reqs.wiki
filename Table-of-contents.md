@@ -4,7 +4,11 @@ So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, Qin
 # Abstract
 # Introduction
 (Stephen: I think the intro should include operator motivation and requirements for ATSSS. This probably covers some of the "What ATSSS is intended to do" section. The operator motivation is largely to have the ability to deliver the best possible user experience to the end customer by using both the fixed and mobile access networks. The requirements are driven by the two primary operator use cases: fixed hybrid access for the residential gateway and the nomadic mobile device. The main requirements are: failover, boosted throughput (i.e. topping up the operator's preferred access with capacity from the secondary access to achieve the desired throughput), and fast seamless handover for real time services)
-(Olivier: although fixed hybrid access is a clear use case as well, it is not exactly ATSSS. Adding this makes the document more general, but also increases the risk of considering it too complex by IETF)  
+
+(Olivier: although fixed hybrid access is a clear use case as well, it is not exactly ATSSS. Adding this makes the document more general, but also increases the risk of considering it too complex by IETF)
+
+(Markus: Agree to limit to the ATSSS use case, since the BBF adopts ATSSS for Hybrid Access purposes. However, mentioning this BBF adoption shortly in the introduction is certainly not wrong and makes IETF aware that there is a scope beyond the pure 3GPP use case.)
+
 (Spencer: I would agree with that plan).
 
 # Concept and terminology (Addition suggested by Andreas)
