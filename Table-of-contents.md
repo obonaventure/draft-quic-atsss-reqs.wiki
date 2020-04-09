@@ -44,10 +44,12 @@ So far, look for contributions from Anna, Andreas, Spencer, and Stephen - please
 (Spencer: I think this is also important in the concepts material)
 
 # What problems 3GPP is encountering using MP-TCP
-Are any of these problems unique to 3GPP usage in ATSSS?
+(Spencer: Are any of these problems unique to 3GPP usage in ATSSS?)
 
 (Anna: Perhaps phrase title as limitations rather than problems.)
 
 (Spencer: I agree)
 
 (Anna: This should be tied to the target for Release 17 and the requirements that poses.)
+
+(Spencer: I agree, and if people are OK not including requirements in -00, or including them in a separate draft, this is in the right place - otherwise, requirements needs to follow this material)
