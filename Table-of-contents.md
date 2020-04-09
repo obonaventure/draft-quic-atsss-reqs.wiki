@@ -40,7 +40,7 @@ This would be understandable by IETFers)
 * Multiple encryption layer (ATSSS IPsec for 3GPP untrusted path, MP-QUIC tunnel, QUIC; Currently discussed in the MASQUE context)
 * CC over CC
 * Unreliable QUIC for the tunnel to avoid reliability over reliability respectively latency issues?! -> Datagram support within QUIC
-* Reassembly for a MP-QUIC combined with Datgram support -> Proper re-ordering algorithms specified e.g. in something similar like https://tools.ietf.org/html/draft-bonaventure-iccrg-schedulers. Maybe also in combination with QUIC-FEC.
+* Reassembly of a Datagram MP-QUIC stream on the receiver side -> Proper re-ordering algorithms specified e.g. in something similar like https://tools.ietf.org/html/draft-bonaventure-iccrg-schedulers. Maybe also in combination with QUIC-FEC.
 )
 
 (Olivier: I would focus on explaining simple scenarios
