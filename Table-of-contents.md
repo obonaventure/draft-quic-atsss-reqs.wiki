@@ -1,10 +1,10 @@
 Please provide a brief description for a proposed table of contents for the draft
 
-So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, and Qing - please add your name if you're typing here!
+So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, Qing and Olivier - please add your name if you're typing here!
 # Abstract
 # Introduction
 (Stephen: I think the intro should include operator motivation and requirements for ATSSS. This probably covers some of the "What ATSSS is intended to do" section. The operator motivation is largely to have the ability to deliver the best possible user experience to the end customer by using both the fixed and mobile access networks. The requirements are driven by the two primary operator use cases: fixed hybrid access for the residential gateway and the nomadic mobile device. The main requirements are: failover, boosted throughput (i.e. topping up the operator's preferred access with capacity from the secondary access to achieve the desired throughput), and fast seamless handover for real time services)
-
+(Olivier: although fixed hybrid access is a clear use case as well, it is not exactly ATSSS. Adding this makes the document more general, but also increases the risk of considering it too complex by IETF)  
 (Spencer: I would agree with that plan).
 
 # Concept and terminology (Addition suggested by Andreas)
@@ -12,10 +12,18 @@ So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, and
 
 (Spencer: Yes, although I hope there aren't a lot of terms. My opinion is, the more this draft maps onto the 5G architecture, the less successful we would be in explaining it to the IETF)
 
+(Olivier: I would suggest to only define one term: ATSSS and then use as much IETF terminology and map to IETF protocols by considering simple examples. Having a long list of acronyms would encourage the readers to stop reading the document)
+
 # High level overview of ATSSS (Addition suggested by Anna)
 (Anna: I suggest to start with a high level overview of ATSSS and then go into the functionality in Release 16 and the target for Release 17. This high level overview may also be done as introductory text if we choose to make the Rel16, use of MPTCP and Rel17 parts subsections.)
 
 (Spencer would agree with this, but again, it's going to be really important that we don't explain too much - and explaining differences between Rel16 and Rel17 would likely be "too much" for IETF people who don't follow 3GPP. So I'd explain Rel17 as practiced today, if that's our baseline)
+
+(Olivier: I would suggest to limit the different between R16 and R17 as follows:
+- R16 only supports TCP using proxies with an IETF protocol
+- R17 will carry TCP, UDP and plain IP
+This would be understandable by IETFers)
+
 
 # What ATSSS is intended to do (in Release 16?)
 (Spencer believes the scope of ATSSS is a lot more limited than "sharing bandwidth appropriately across multiple arbitrary paths", which is probably what's driving the people in QUIC who are worried about general multipath solutions)
@@ -30,6 +38,11 @@ So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, and
 * Unreliable QUIC for the tunnel to avoid reliability over reliability respectively latency issues?! -> Datagram support within QUIC
 * Reassembly for a MP-QUIC combined with Datgram support -> Proper re-ordering algorithms specified e.g. in something similar like https://tools.ietf.org/html/draft-bonaventure-iccrg-schedulers. Maybe also in combination with QUIC-FEC.
 )
+
+(Olivier: I would focus on explaining simple scenarios
+- use two paths to transport one plain IP flow with switching initially and splitting later 
+- use two paths to transport one TCP connection with switching initially and splitting later 
+steering is something which is related to policies and needs to be handled by 3GPP without too much input from IETF)
 
 # ATSSS Requirements
 (Andreas: Here can be the list of requirements that are analysed based on the Concept and ATSSS architecture.)
@@ -68,3 +81,5 @@ So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, and
 (Qing: suggest to add a section describing what QUIC needs to do in order to solve the problems 3GPP is encountering using MP-TCP, to give IETF a clear target)
 
 (Markus: Will be most probably the fact, that MPTCP does not support any traffic than TCP efficiently?! Compare reference 1.ii, Slide 3)
+
+(Olivier: agreed, this is the main motivation to add MPQUIC and datagram support is well accepted within the quic WG)
