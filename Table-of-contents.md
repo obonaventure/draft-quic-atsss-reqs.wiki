@@ -1,17 +1,11 @@
 Please provide a brief description for a proposed table of contents for the draft
 
-Spencer is suggesting (and, now, responding)
-
-Anna: added suggestions in Spencers TOC, marking them as such.
-
-Andreas: added suggestions, marking them as such.
-Ditto Stephen
-
+So far, look for contributions from Anna, Andreas, Spencer, and Stephen - please add your name if you're typing here!
 # Abstract
 # Introduction
 (Stephen: I think the intro should include operator motivation and requirements for ATSSS. This probably covers some of the "What ATSSS is intended to do" section. The operator motivation is largely to have the ability to deliver the best possible user experience to the end customer by using both the fixed and mobile access networks. The requirements are driven by the two primary operator use cases: fixed hybrid access for the residential gateway and the nomadic mobile device. The main requirements are: failover, boosted throughput (i.e. topping up the operator's preferred access with capacity from the secondary access to achieve the desired throughput), and fast seamless handover for real time services)
 
-(Spencer: I would agree with that plan. ("Of course, that's what I meant, it's just not what I said". See any of my -00 drafts for samples).
+(Spencer: I would agree with that plan).
 
 # Concept and terminology (Addition suggested by Andreas)
 (Andreas: start with terminology that defines terms later used, and the main concepts. Then we can go in the details of what Reliable 16 and Reliable 17 puts in following separate sections, which can be parts of what Anna proposed)
@@ -47,7 +41,7 @@ Ditto Stephen
 
 # What ATSSS extensions are targeted in Release 17 (Addition suggested by Anna)
 
-Spencer: I think this is also important in the concepts material)
+(Spencer: I think this is also important in the concepts material)
 
 # What problems 3GPP is encountering using MP-TCP
 Are any of these problems unique to 3GPP usage in ATSSS?
