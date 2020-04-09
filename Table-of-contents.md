@@ -1,6 +1,6 @@
 Please provide a brief description for a proposed table of contents for the draft
 
-So far, look for contributions from Anna, Andreas, Spencer, Stephen, and Qing - please add your name if you're typing here!
+So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, and Qing - please add your name if you're typing here!
 # Abstract
 # Introduction
 (Stephen: I think the intro should include operator motivation and requirements for ATSSS. This probably covers some of the "What ATSSS is intended to do" section. The operator motivation is largely to have the ability to deliver the best possible user experience to the end customer by using both the fixed and mobile access networks. The requirements are driven by the two primary operator use cases: fixed hybrid access for the residential gateway and the nomadic mobile device. The main requirements are: failover, boosted throughput (i.e. topping up the operator's preferred access with capacity from the secondary access to achieve the desired throughput), and fast seamless handover for real time services)
@@ -23,6 +23,13 @@ So far, look for contributions from Anna, Andreas, Spencer, Stephen, and Qing - 
 (Markus: An important fact of ATSSS and Hybrid Access architecture is, that MP protocols are not implemented E2E, rather they are terminated between UE/RG and operator network. MPTCP in this respect is easy to handle, since it can be terminated/converted by a TCP proxy. (MP-)QUIC put the challenge that it is intended to work E2E, without any opportunity to intercept in between.
 
 (Spencer - yes, that will be key. It's worth asking now, if this is the only challenge we see to using (MP-)QUIC. )
+
+(Markus: No, please look into reference 1.ii and https://mailarchive.ietf.org/arch/msg/quic/M4ftdooSOhloQcnqyx8oagZpRe0/. I assume that we talk about transporting QUIC (or generic UDP traffic) over a MP-QUIC managed tunnel between UE/RG and UPF, which is a direct consequence of above mentioned QUIC's e2e encryption. This leads to further implications/needs:
+* Multiple encryption layer (ATSSS IPsec for 3GPP untrusted path, MP-QUIC tunnel, QUIC; Currently discussed in the MASQUE context)
+* CC over CC
+* Unreliable QUIC for the tunnel to avoid reliability over reliability respectively latency issues?! -> Datagram support within QUIC
+* Reassembly for a MP-QUIC combined with Datgram support -> Proper re-ordering algorithms specified e.g. in something similar like https://tools.ietf.org/html/draft-bonaventure-iccrg-schedulers. Maybe also in combination with QUIC-FEC.
+)
 
 # ATSSS Requirements
 (Andreas: Here can be the list of requirements that are analysed based on the Concept and ATSSS architecture.)
@@ -54,5 +61,10 @@ So far, look for contributions from Anna, Andreas, Spencer, Stephen, and Qing - 
 
 (Spencer: I agree, and if people are OK not including requirements in -00, or including them in a separate draft, this is in the right place - otherwise, requirements needs to follow this material)
 
+# Existing MP capable IETF protocols compared to ATSSS Rel. 17 requirements
+(Markus: Compare existing protocols, e.g. MPTCP, MP-QUIC, CMT-SCTP, MP-DCCP with the ATSSS requirements to either strengthen a MP-QUIC solution and/or find (interim) alternatives.
+
 # What can QUIC do to solve the 3GPP problems
 (Qing: suggest to add a section describing what QUIC needs to do in order to solve the problems 3GPP is encountering using MP-TCP, to give IETF a clear target)
+
+(Markus: Will be most probably the fact, that MPTCP does not support any traffic than TCP efficiently?! Compare reference 1.ii, Slide 3)
