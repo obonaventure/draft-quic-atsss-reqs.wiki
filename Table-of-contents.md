@@ -1,6 +1,6 @@
 Please provide a brief description for a proposed table of contents for the draft
 
-So far, look for contributions from Anna, Andreas, Spencer, and Stephen - please add your name if you're typing here!
+So far, look for contributions from Anna, Andreas, Spencer, Stephen, and Qing - please add your name if you're typing here!
 # Abstract
 # Introduction
 (Stephen: I think the intro should include operator motivation and requirements for ATSSS. This probably covers some of the "What ATSSS is intended to do" section. The operator motivation is largely to have the ability to deliver the best possible user experience to the end customer by using both the fixed and mobile access networks. The requirements are driven by the two primary operator use cases: fixed hybrid access for the residential gateway and the nomadic mobile device. The main requirements are: failover, boosted throughput (i.e. topping up the operator's preferred access with capacity from the secondary access to achieve the desired throughput), and fast seamless handover for real time services)
@@ -53,3 +53,6 @@ So far, look for contributions from Anna, Andreas, Spencer, and Stephen - please
 (Anna: This should be tied to the target for Release 17 and the requirements that poses.)
 
 (Spencer: I agree, and if people are OK not including requirements in -00, or including them in a separate draft, this is in the right place - otherwise, requirements needs to follow this material)
+
+# What can QUIC do to solve the 3GPP problems
+(Qing: suggest to add a section describing what QUIC needs to do in order to solve the problems 3GPP is encountering using MP-TCP, to give IETF a clear target)
