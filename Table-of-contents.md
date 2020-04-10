@@ -50,6 +50,8 @@ steering is something which is related to policies and needs to be handled by 3G
 
 (Nicolas: What about non-IP? The ATSSS-LL is supposed to cover Ethernet traffic. Could it be also tunneled into MPQUIC?)
 
+(Olivier: We can add Ethernet, this would be acceptable by IETF)
+
 # ATSSS Requirements
 (Andreas: Here can be the list of requirements that are analysed based on the Concept and ATSSS architecture.)
 
