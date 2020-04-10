@@ -1,6 +1,6 @@
 Please provide a brief description for a proposed table of contents for the draft
 
-So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, Qing and Olivier - please add your name if you're typing here!
+So far, look for contributions from Anna, Andreas, Markus, Spencer, Stephen, Qing, Olivier and Nicolas - please add your name if you're typing here!
 # Abstract
 # Introduction
 (Stephen: I think the intro should include operator motivation and requirements for ATSSS. This probably covers some of the "What ATSSS is intended to do" section. The operator motivation is largely to have the ability to deliver the best possible user experience to the end customer by using both the fixed and mobile access networks. The requirements are driven by the two primary operator use cases: fixed hybrid access for the residential gateway and the nomadic mobile device. The main requirements are: failover, boosted throughput (i.e. topping up the operator's preferred access with capacity from the secondary access to achieve the desired throughput), and fast seamless handover for real time services)
@@ -47,6 +47,8 @@ This would be understandable by IETFers)
 - use two paths to transport one plain IP flow with switching initially and splitting later 
 - use two paths to transport one TCP connection with switching initially and splitting later 
 steering is something which is related to policies and needs to be handled by 3GPP without too much input from IETF)
+
+(Nicolas: What about non-IP? The ATSSS-LL is supposed to cover Ethernet traffic. Could it be also tunneled into MPQUIC?)
 
 # ATSSS Requirements
 (Andreas: Here can be the list of requirements that are analysed based on the Concept and ATSSS architecture.)
